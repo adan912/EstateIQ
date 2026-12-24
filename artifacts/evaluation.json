@@ -1,0 +1,4204 @@
+{
+  "selected_model": "Ridge regression",
+  "test": {
+    "r2": 0.1046856125282789,
+    "mae": 128949.653323763,
+    "rmse": 865891.9739395201
+  },
+  "training_samples": 3555,
+  "test_samples": 963,
+  "cutoff": "2014-06-26",
+  "date_min": "2014-05-02",
+  "date_max": "2014-07-10",
+  "models": [
+    {
+      "name": "Linear regression",
+      "cv_r2": 0.5675606592383197,
+      "cv_folds": [
+        0.6962121950286566,
+        0.3952363887000985,
+        0.6112333939862038
+      ],
+      "train": {
+        "r2": 0.5880173413132709,
+        "mae": 105460.8081078021,
+        "rmse": 271513.850782514
+      },
+      "latency_ms": 41.70920001342893,
+      "selected": false
+    },
+    {
+      "name": "Ridge regression",
+      "cv_r2": 0.5742033781342221,
+      "cv_folds": [
+        0.7148880420601078,
+        0.3827452125275961,
+        0.6249768798149624
+      ],
+      "train": {
+        "r2": 0.5816768565333408,
+        "mae": 106470.1405753696,
+        "rmse": 273595.1959890121
+      },
+      "latency_ms": 62.61079997057095,
+      "selected": true
+    },
+    {
+      "name": "Random forest",
+      "cv_r2": 0.5130017179397304,
+      "cv_folds": [
+        0.6248877542350383,
+        0.33730425271775966,
+        0.5768131468663933
+      ],
+      "train": {
+        "r2": 0.7557369363672606,
+        "mae": 67866.84983106976,
+        "rmse": 209065.0425626227
+      },
+      "latency_ms": 308.6349000222981,
+      "selected": false
+    },
+    {
+      "name": "Histogram gradient boosting",
+      "cv_r2": 0.5179456808012478,
+      "cv_folds": [
+        0.6049651787763535,
+        0.36040470670981295,
+        0.5884671569175768
+      ],
+      "train": {
+        "r2": 0.827179051303123,
+        "mae": 79747.81055763537,
+        "rmse": 175853.37739538428
+      },
+      "latency_ms": 55.29589997604489,
+      "selected": false
+    },
+    {
+      "name": "Tuned ridge regression",
+      "cv_r2": 0.5742033781342221,
+      "cv_folds": [
+        0.7148880420601078,
+        0.3827452125275961,
+        0.6249768798149624
+      ],
+      "train": {
+        "r2": 0.5816768565333408,
+        "mae": 106470.1405753696,
+        "rmse": 273595.1959890121
+      },
+      "latency_ms": 21.26229996792972,
+      "selected": false
+    },
+    {
+      "name": "Log-target ridge",
+      "cv_r2": 0.2953303956077513,
+      "cv_folds": [
+        0.8138177381149294,
+        0.37647321692317515,
+        -0.3042997682148507
+      ],
+      "train": {
+        "r2": 0.5508706257511973,
+        "mae": 94032.88961741026,
+        "rmse": 283490.33116157557
+      },
+      "latency_ms": 35.895600041840225,
+      "selected": false
+    }
+  ],
+  "feature_importance": [
+    {
+      "name": "Living and lot area",
+      "mae_increase": 159523.08168981693
+    },
+    {
+      "name": "Location",
+      "mae_increase": 115839.44358923382
+    },
+    {
+      "name": "Amenities and condition",
+      "mae_increase": 16405.73118516842
+    },
+    {
+      "name": "Room layout",
+      "mae_increase": 8093.107817938612
+    },
+    {
+      "name": "Construction",
+      "mae_increase": 1841.9921754372276
+    }
+  ],
+  "notebook_reproduced": {
+    "r2": 0.7478767750797801,
+    "mae": 92221.53203122299,
+    "rmse": 141241.62158899612
+  },
+  "notebook_scaling_corrected": {
+    "r2": 0.7522570046938227,
+    "mae": 89124.36247586692,
+    "rmse": 140009.32450295563
+  },
+  "notebook_reported_r2": 0.7479,
+  "audit": {
+    "rows": 4600,
+    "missing": 0,
+    "duplicates": 0,
+    "nonpositive_price": 49,
+    "zero_bedrooms": 2,
+    "inconsistent_area": 0,
+    "price_p99": 2005220.000000005,
+    "numeric_correlation": {
+      "price": {
+        "price": 1.0,
+        "bedrooms": 0.2,
+        "bathrooms": 0.327,
+        "sqft_living": 0.43,
+        "sqft_lot": 0.05,
+        "floors": 0.151,
+        "waterfront": 0.136,
+        "view": 0.229,
+        "condition": 0.035,
+        "sqft_above": 0.368,
+        "sqft_basement": 0.21,
+        "yr_built": 0.022,
+        "yr_renovated": -0.029
+      },
+      "bedrooms": {
+        "price": 0.2,
+        "bedrooms": 1.0,
+        "bathrooms": 0.546,
+        "sqft_living": 0.595,
+        "sqft_lot": 0.069,
+        "floors": 0.178,
+        "waterfront": -0.003,
+        "view": 0.111,
+        "condition": 0.025,
+        "sqft_above": 0.485,
+        "sqft_basement": 0.334,
+        "yr_built": 0.142,
+        "yr_renovated": -0.061
+      },
+      "bathrooms": {
+        "price": 0.327,
+        "bedrooms": 0.546,
+        "bathrooms": 1.0,
+        "sqft_living": 0.761,
+        "sqft_lot": 0.108,
+        "floors": 0.486,
+        "waterfront": 0.076,
+        "view": 0.212,
+        "condition": -0.12,
+        "sqft_above": 0.69,
+        "sqft_basement": 0.298,
+        "yr_built": 0.463,
+        "yr_renovated": -0.216
+      },
+      "sqft_living": {
+        "price": 0.43,
+        "bedrooms": 0.595,
+        "bathrooms": 0.761,
+        "sqft_living": 1.0,
+        "sqft_lot": 0.211,
+        "floors": 0.345,
+        "waterfront": 0.118,
+        "view": 0.311,
+        "condition": -0.063,
+        "sqft_above": 0.876,
+        "sqft_basement": 0.447,
+        "yr_built": 0.288,
+        "yr_renovated": -0.123
+      },
+      "sqft_lot": {
+        "price": 0.05,
+        "bedrooms": 0.069,
+        "bathrooms": 0.108,
+        "sqft_living": 0.211,
+        "sqft_lot": 1.0,
+        "floors": 0.004,
+        "waterfront": 0.017,
+        "view": 0.074,
+        "condition": 0.001,
+        "sqft_above": 0.216,
+        "sqft_basement": 0.035,
+        "yr_built": 0.051,
+        "yr_renovated": -0.023
+      },
+      "floors": {
+        "price": 0.151,
+        "bedrooms": 0.178,
+        "bathrooms": 0.486,
+        "sqft_living": 0.345,
+        "sqft_lot": 0.004,
+        "floors": 1.0,
+        "waterfront": 0.022,
+        "view": 0.031,
+        "condition": -0.275,
+        "sqft_above": 0.523,
+        "sqft_basement": -0.256,
+        "yr_built": 0.467,
+        "yr_renovated": -0.234
+      },
+      "waterfront": {
+        "price": 0.136,
+        "bedrooms": -0.003,
+        "bathrooms": 0.076,
+        "sqft_living": 0.118,
+        "sqft_lot": 0.017,
+        "floors": 0.022,
+        "waterfront": 1.0,
+        "view": 0.361,
+        "condition": 0.0,
+        "sqft_above": 0.079,
+        "sqft_basement": 0.098,
+        "yr_built": -0.024,
+        "yr_renovated": 0.009
+      },
+      "view": {
+        "price": 0.229,
+        "bedrooms": 0.111,
+        "bathrooms": 0.212,
+        "sqft_living": 0.311,
+        "sqft_lot": 0.074,
+        "floors": 0.031,
+        "waterfront": 0.361,
+        "view": 1.0,
+        "condition": 0.063,
+        "sqft_above": 0.174,
+        "sqft_basement": 0.322,
+        "yr_built": -0.064,
+        "yr_renovated": 0.023
+      },
+      "condition": {
+        "price": 0.035,
+        "bedrooms": 0.025,
+        "bathrooms": -0.12,
+        "sqft_living": -0.063,
+        "sqft_lot": 0.001,
+        "floors": -0.275,
+        "waterfront": 0.0,
+        "view": 0.063,
+        "condition": 1.0,
+        "sqft_above": -0.178,
+        "sqft_basement": 0.201,
+        "yr_built": -0.4,
+        "yr_renovated": -0.187
+      },
+      "sqft_above": {
+        "price": 0.368,
+        "bedrooms": 0.485,
+        "bathrooms": 0.69,
+        "sqft_living": 0.876,
+        "sqft_lot": 0.216,
+        "floors": 0.523,
+        "waterfront": 0.079,
+        "view": 0.174,
+        "condition": -0.178,
+        "sqft_above": 1.0,
+        "sqft_basement": -0.039,
+        "yr_built": 0.409,
+        "yr_renovated": -0.16
+      },
+      "sqft_basement": {
+        "price": 0.21,
+        "bedrooms": 0.334,
+        "bathrooms": 0.298,
+        "sqft_living": 0.447,
+        "sqft_lot": 0.035,
+        "floors": -0.256,
+        "waterfront": 0.098,
+        "view": 0.322,
+        "condition": 0.201,
+        "sqft_above": -0.039,
+        "sqft_basement": 1.0,
+        "yr_built": -0.162,
+        "yr_renovated": 0.043
+      },
+      "yr_built": {
+        "price": 0.022,
+        "bedrooms": 0.142,
+        "bathrooms": 0.463,
+        "sqft_living": 0.288,
+        "sqft_lot": 0.051,
+        "floors": 0.467,
+        "waterfront": -0.024,
+        "view": -0.064,
+        "condition": -0.4,
+        "sqft_above": 0.409,
+        "sqft_basement": -0.162,
+        "yr_built": 1.0,
+        "yr_renovated": -0.321
+      },
+      "yr_renovated": {
+        "price": -0.029,
+        "bedrooms": -0.061,
+        "bathrooms": -0.216,
+        "sqft_living": -0.123,
+        "sqft_lot": -0.023,
+        "floors": -0.234,
+        "waterfront": 0.009,
+        "view": 0.023,
+        "condition": -0.187,
+        "sqft_above": -0.16,
+        "sqft_basement": 0.043,
+        "yr_built": -0.321,
+        "yr_renovated": 1.0
+      }
+    }
+  },
+  "holdout": [
+    {
+      "actual": 937000.0,
+      "predicted": 832700.7490465317
+    },
+    {
+      "actual": 518500.0,
+      "predicted": 535947.058456868
+    },
+    {
+      "actual": 563500.0,
+      "predicted": 419772.67462968896
+    },
+    {
+      "actual": 1050000.0,
+      "predicted": 968235.5663155842
+    },
+    {
+      "actual": 350000.0,
+      "predicted": 309464.6755041097
+    },
+    {
+      "actual": 826000.0,
+      "predicted": 784596.9175682062
+    },
+    {
+      "actual": 225000.0,
+      "predicted": 283785.6720592667
+    },
+    {
+      "actual": 235867.0,
+      "predicted": 252088.69387845063
+    },
+    {
+      "actual": 399000.0,
+      "predicted": 636282.0984580348
+    },
+    {
+      "actual": 177500.0,
+      "predicted": 170704.1765135735
+    },
+    {
+      "actual": 224000.0,
+      "predicted": 221513.50622902095
+    },
+    {
+      "actual": 302000.0,
+      "predicted": 200978.0286897954
+    },
+    {
+      "actual": 760000.0,
+      "predicted": 877631.210212426
+    },
+    {
+      "actual": 460000.0,
+      "predicted": 470764.8665103649
+    },
+    {
+      "actual": 415000.0,
+      "predicted": 303659.8812327351
+    },
+    {
+      "actual": 669000.0,
+      "predicted": 466098.0941500301
+    },
+    {
+      "actual": 254600.0,
+      "predicted": 213615.85180199693
+    },
+    {
+      "actual": 357250.0,
+      "predicted": 387591.90050345694
+    },
+    {
+      "actual": 910000.0,
+      "predicted": 1004688.0159669922
+    },
+    {
+      "actual": 725000.0,
+      "predicted": 813225.558670223
+    },
+    {
+      "actual": 670000.0,
+      "predicted": 574245.684602558
+    },
+    {
+      "actual": 440000.0,
+      "predicted": 531711.3661758904
+    },
+    {
+      "actual": 1025000.0,
+      "predicted": 1170356.6713606697
+    },
+    {
+      "actual": 320000.0,
+      "predicted": 418097.75649966666
+    },
+    {
+      "actual": 310000.0,
+      "predicted": 450927.5533176374
+    },
+    {
+      "actual": 772650.0,
+      "predicted": 862378.3579341145
+    },
+    {
+      "actual": 669950.0,
+      "predicted": 616479.4823876334
+    },
+    {
+      "actual": 690000.0,
+      "predicted": 694086.7635781358
+    },
+    {
+      "actual": 385000.0,
+      "predicted": 569308.292090638
+    },
+    {
+      "actual": 663000.0,
+      "predicted": 1270916.7859622296
+    },
+    {
+      "actual": 300000.0,
+      "predicted": 351043.0567305053
+    },
+    {
+      "actual": 225500.0,
+      "predicted": 272184.70803744666
+    },
+    {
+      "actual": 320000.0,
+      "predicted": 287692.0856890903
+    },
+    {
+      "actual": 775000.0,
+      "predicted": 801283.222421425
+    },
+    {
+      "actual": 805000.0,
+      "predicted": 874561.9323448071
+    },
+    {
+      "actual": 252750.0,
+      "predicted": 104806.19780967216
+    },
+    {
+      "actual": 254000.0,
+      "predicted": 314162.53756101563
+    },
+    {
+      "actual": 620000.0,
+      "predicted": 672716.5854994791
+    },
+    {
+      "actual": 435000.0,
+      "predicted": 456336.67665520706
+    },
+    {
+      "actual": 460000.0,
+      "predicted": 497947.27942039206
+    },
+    {
+      "actual": 268000.0,
+      "predicted": 249255.00985505825
+    },
+    {
+      "actual": 446000.0,
+      "predicted": 446098.4495433131
+    },
+    {
+      "actual": 285000.0,
+      "predicted": 196823.23499425163
+    },
+    {
+      "actual": 530000.0,
+      "predicted": 705340.9382577303
+    },
+    {
+      "actual": 402000.0,
+      "predicted": 455691.0159104071
+    },
+    {
+      "actual": 358000.0,
+      "predicted": 541031.2606318416
+    },
+    {
+      "actual": 354950.0,
+      "predicted": 363085.43981283996
+    },
+    {
+      "actual": 405000.0,
+      "predicted": 392764.2941131736
+    },
+    {
+      "actual": 568000.0,
+      "predicted": 531209.8549074165
+    },
+    {
+      "actual": 575000.0,
+      "predicted": 780889.4688553337
+    },
+    {
+      "actual": 315000.0,
+      "predicted": 238942.4122383445
+    },
+    {
+      "actual": 280927.0,
+      "predicted": 300521.4334220245
+    },
+    {
+      "actual": 440000.0,
+      "predicted": 436781.03430909716
+    },
+    {
+      "actual": 270000.0,
+      "predicted": 476782.40598028933
+    },
+    {
+      "actual": 755000.0,
+      "predicted": 786087.9980061395
+    },
+    {
+      "actual": 289659.0,
+      "predicted": 395772.6163762035
+    },
+    {
+      "actual": 555000.0,
+      "predicted": 748130.2407468683
+    },
+    {
+      "actual": 450000.0,
+      "predicted": 335292.8628487019
+    },
+    {
+      "actual": 1145000.0,
+      "predicted": 950665.9562623455
+    },
+    {
+      "actual": 495000.0,
+      "predicted": 377457.7551805521
+    },
+    {
+      "actual": 1250000.0,
+      "predicted": 1181049.2167796532
+    },
+    {
+      "actual": 580000.0,
+      "predicted": 445269.8088998276
+    },
+    {
+      "actual": 560000.0,
+      "predicted": 544097.1141094682
+    },
+    {
+      "actual": 1080000.0,
+      "predicted": 1113223.3375794669
+    },
+    {
+      "actual": 450000.0,
+      "predicted": 459826.3857327611
+    },
+    {
+      "actual": 815000.0,
+      "predicted": 900137.2722227431
+    },
+    {
+      "actual": 354000.0,
+      "predicted": 453801.70003175805
+    },
+    {
+      "actual": 279900.0,
+      "predicted": 232047.1555335339
+    },
+    {
+      "actual": 339000.0,
+      "predicted": 318201.8868658218
+    },
+    {
+      "actual": 1340000.0,
+      "predicted": 949868.9064263699
+    },
+    {
+      "actual": 710000.0,
+      "predicted": 739572.9596500112
+    },
+    {
+      "actual": 815000.0,
+      "predicted": 839526.1916018313
+    },
+    {
+      "actual": 800000.0,
+      "predicted": 704672.3940991495
+    },
+    {
+      "actual": 638000.0,
+      "predicted": 575117.0448132781
+    },
+    {
+      "actual": 475580.0,
+      "predicted": 397160.4765485569
+    },
+    {
+      "actual": 243800.0,
+      "predicted": 269298.914304943
+    },
+    {
+      "actual": 600000.0,
+      "predicted": 680727.0243504302
+    },
+    {
+      "actual": 620000.0,
+      "predicted": 621369.4280165033
+    },
+    {
+      "actual": 750000.0,
+      "predicted": 616250.7669044943
+    },
+    {
+      "actual": 626000.0,
+      "predicted": 697159.3745805274
+    },
+    {
+      "actual": 230000.0,
+      "predicted": 149804.3844345485
+    },
+    {
+      "actual": 537000.0,
+      "predicted": 650981.653683754
+    },
+    {
+      "actual": 210000.0,
+      "predicted": 119000.87723540585
+    },
+    {
+      "actual": 200500.0,
+      "predicted": 187116.06587938895
+    },
+    {
+      "actual": 253500.0,
+      "predicted": 200881.72024515545
+    },
+    {
+      "actual": 150000.0,
+      "predicted": 135282.0763789271
+    },
+    {
+      "actual": 440000.0,
+      "predicted": 489831.93176775996
+    },
+    {
+      "actual": 667000.0,
+      "predicted": 720665.104144627
+    },
+    {
+      "actual": 660000.0,
+      "predicted": 466708.598253036
+    },
+    {
+      "actual": 695000.0,
+      "predicted": 736398.5681916192
+    },
+    {
+      "actual": 440000.0,
+      "predicted": 403599.22520811635
+    },
+    {
+      "actual": 1388000.0,
+      "predicted": 1350783.0584904063
+    },
+    {
+      "actual": 219500.0,
+      "predicted": 146030.7303335988
+    },
+    {
+      "actual": 220000.0,
+      "predicted": 224804.38677827828
+    },
+    {
+      "actual": 270000.0,
+      "predicted": 436121.35575543623
+    },
+    {
+      "actual": 900000.0,
+      "predicted": 893373.6913435047
+    },
+    {
+      "actual": 1990000.0,
+      "predicted": 1423075.6747940236
+    },
+    {
+      "actual": 800000.0,
+      "predicted": 698814.4549374327
+    },
+    {
+      "actual": 365000.0,
+      "predicted": 399717.0105517429
+    },
+    {
+      "actual": 1387800.0,
+      "predicted": 1119189.5710236258
+    },
+    {
+      "actual": 451000.0,
+      "predicted": 721510.5960667303
+    },
+    {
+      "actual": 202000.0,
+      "predicted": 160920.02168416604
+    },
+    {
+      "actual": 1410000.0,
+      "predicted": 1384886.3675666428
+    },
+    {
+      "actual": 471000.0,
+      "predicted": 449784.8713372308
+    },
+    {
+      "actual": 827000.0,
+      "predicted": 811794.0427803295
+    },
+    {
+      "actual": 235000.0,
+      "predicted": 310716.3674576776
+    },
+    {
+      "actual": 216500.0,
+      "predicted": 219442.74240561976
+    },
+    {
+      "actual": 359000.0,
+      "predicted": 306273.6619239126
+    },
+    {
+      "actual": 252500.0,
+      "predicted": 264929.2336895942
+    },
+    {
+      "actual": 370000.0,
+      "predicted": 545996.9961324907
+    },
+    {
+      "actual": 663000.0,
+      "predicted": 558300.1957349189
+    },
+    {
+      "actual": 971971.0,
+      "predicted": 743612.9099417985
+    },
+    {
+      "actual": 420000.0,
+      "predicted": 151658.80764678877
+    },
+    {
+      "actual": 330675.0,
+      "predicted": 323779.993605337
+    },
+    {
+      "actual": 240000.0,
+      "predicted": 267252.35245641775
+    },
+    {
+      "actual": 334888.0,
+      "predicted": 197767.68123615824
+    },
+    {
+      "actual": 414000.0,
+      "predicted": 440184.35220392665
+    },
+    {
+      "actual": 782900.0,
+      "predicted": 653702.2835538841
+    },
+    {
+      "actual": 525000.0,
+      "predicted": 615284.2980102036
+    },
+    {
+      "actual": 429900.0,
+      "predicted": 478206.7154000421
+    },
+    {
+      "actual": 390000.0,
+      "predicted": 466650.9446661364
+    },
+    {
+      "actual": 224000.0,
+      "predicted": 331643.384802375
+    },
+    {
+      "actual": 257500.0,
+      "predicted": 218542.11718227417
+    },
+    {
+      "actual": 665000.0,
+      "predicted": 633576.8722306552
+    },
+    {
+      "actual": 327000.0,
+      "predicted": 340367.2968356053
+    },
+    {
+      "actual": 425000.0,
+      "predicted": 408184.6121717321
+    },
+    {
+      "actual": 687500.0,
+      "predicted": 785580.8003575878
+    },
+    {
+      "actual": 672500.0,
+      "predicted": 691584.7860780321
+    },
+    {
+      "actual": 140000.0,
+      "predicted": 88339.67449795135
+    },
+    {
+      "actual": 215500.0,
+      "predicted": 185669.19324973784
+    },
+    {
+      "actual": 464900.0,
+      "predicted": 491244.80949838366
+    },
+    {
+      "actual": 417000.0,
+      "predicted": 498801.8924918698
+    },
+    {
+      "actual": 453000.0,
+      "predicted": 557836.0341846491
+    },
+    {
+      "actual": 700000.0,
+      "predicted": 821528.8628226009
+    },
+    {
+      "actual": 1619999.0,
+      "predicted": 1242479.6580786903
+    },
+    {
+      "actual": 259500.0,
+      "predicted": 307287.23310236365
+    },
+    {
+      "actual": 460000.0,
+      "predicted": 443497.4904359569
+    },
+    {
+      "actual": 561500.0,
+      "predicted": 598025.6261636466
+    },
+    {
+      "actual": 641000.0,
+      "predicted": 581735.8092199711
+    },
+    {
+      "actual": 330000.0,
+      "predicted": 314059.83914282726
+    },
+    {
+      "actual": 447000.0,
+      "predicted": 471779.02195262886
+    },
+    {
+      "actual": 320000.0,
+      "predicted": 452662.48980740516
+    },
+    {
+      "actual": 212700.0,
+      "predicted": 328220.1414656886
+    },
+    {
+      "actual": 260000.0,
+      "predicted": 406487.1390106938
+    },
+    {
+      "actual": 410000.0,
+      "predicted": 190980.56889209786
+    },
+    {
+      "actual": 355000.0,
+      "predicted": 272135.1454576539
+    },
+    {
+      "actual": 275500.0,
+      "predicted": 212255.11090638064
+    },
+    {
+      "actual": 415000.0,
+      "predicted": 444604.8562844135
+    },
+    {
+      "actual": 279000.0,
+      "predicted": 216992.48737291724
+    },
+    {
+      "actual": 350000.0,
+      "predicted": 316257.06396106514
+    },
+    {
+      "actual": 355000.0,
+      "predicted": 281109.19444756216
+    },
+    {
+      "actual": 750000.0,
+      "predicted": 665223.4919157133
+    },
+    {
+      "actual": 235000.0,
+      "predicted": 249067.87764362863
+    },
+    {
+      "actual": 209950.0,
+      "predicted": 41631.11137812259
+    },
+    {
+      "actual": 230000.0,
+      "predicted": 212202.62725607026
+    },
+    {
+      "actual": 725000.0,
+      "predicted": 763244.178243725
+    },
+    {
+      "actual": 430000.0,
+      "predicted": 491718.85087464144
+    },
+    {
+      "actual": 661500.0,
+      "predicted": 588730.8563656114
+    },
+    {
+      "actual": 738000.0,
+      "predicted": 723548.4405177068
+    },
+    {
+      "actual": 1820000.0,
+      "predicted": 1712484.2674186002
+    },
+    {
+      "actual": 221000.0,
+      "predicted": 312386.28981820587
+    },
+    {
+      "actual": 665000.0,
+      "predicted": 625473.2898047119
+    },
+    {
+      "actual": 255000.0,
+      "predicted": 236468.61244015832
+    },
+    {
+      "actual": 1195000.0,
+      "predicted": 1140595.8020401988
+    },
+    {
+      "actual": 355000.0,
+      "predicted": 348613.34566235176
+    },
+    {
+      "actual": 755000.0,
+      "predicted": 707623.326547867
+    },
+    {
+      "actual": 300000.0,
+      "predicted": 371823.9893010438
+    },
+    {
+      "actual": 500000.0,
+      "predicted": 493538.5137844052
+    },
+    {
+      "actual": 191000.0,
+      "predicted": 329767.16515797423
+    },
+    {
+      "actual": 315000.0,
+      "predicted": 724246.4187173762
+    },
+    {
+      "actual": 415000.0,
+      "predicted": 403487.4551117073
+    },
+    {
+      "actual": 394000.0,
+      "predicted": 568254.7138143638
+    },
+    {
+      "actual": 490000.0,
+      "predicted": 439976.89108348615
+    },
+    {
+      "actual": 523460.0,
+      "predicted": 508423.6404603537
+    },
+    {
+      "actual": 550000.0,
+      "predicted": 854313.2386285193
+    },
+    {
+      "actual": 342000.0,
+      "predicted": 287492.7203700254
+    },
+    {
+      "actual": 560000.0,
+      "predicted": 523520.9752186687
+    },
+    {
+      "actual": 1050000.0,
+      "predicted": 1239591.274950633
+    },
+    {
+      "actual": 710000.0,
+      "predicted": 775399.3131697259
+    },
+    {
+      "actual": 1020000.0,
+      "predicted": 916356.4612646905
+    },
+    {
+      "actual": 399950.0,
+      "predicted": 474912.90205830906
+    },
+    {
+      "actual": 480000.0,
+      "predicted": 553731.243709824
+    },
+    {
+      "actual": 410000.0,
+      "predicted": 684999.9151121327
+    },
+    {
+      "actual": 530000.0,
+      "predicted": 542075.5209819493
+    },
+    {
+      "actual": 528000.0,
+      "predicted": 932584.9513287717
+    },
+    {
+      "actual": 469900.0,
+      "predicted": 603514.6877547691
+    },
+    {
+      "actual": 397000.0,
+      "predicted": 170116.8379674211
+    },
+    {
+      "actual": 718500.0,
+      "predicted": 668823.8153385626
+    },
+    {
+      "actual": 195000.0,
+      "predicted": 314995.59594119363
+    },
+    {
+      "actual": 285000.0,
+      "predicted": 255727.31379811547
+    },
+    {
+      "actual": 295000.0,
+      "predicted": 225689.5345170276
+    },
+    {
+      "actual": 602000.0,
+      "predicted": 592608.3221988705
+    },
+    {
+      "actual": 235000.0,
+      "predicted": 395634.00608565286
+    },
+    {
+      "actual": 465000.0,
+      "predicted": 558290.7980405346
+    },
+    {
+      "actual": 234000.0,
+      "predicted": 119232.75079703948
+    },
+    {
+      "actual": 504200.0,
+      "predicted": 401164.85129051015
+    },
+    {
+      "actual": 710000.0,
+      "predicted": 661891.7345982528
+    },
+    {
+      "actual": 589500.0,
+      "predicted": 664498.2535169371
+    },
+    {
+      "actual": 415000.0,
+      "predicted": 609119.4630091633
+    },
+    {
+      "actual": 735000.0,
+      "predicted": 654872.1497060894
+    },
+    {
+      "actual": 427000.0,
+      "predicted": 498158.0711998203
+    },
+    {
+      "actual": 982000.0,
+      "predicted": 1046520.9573129105
+    },
+    {
+      "actual": 459000.0,
+      "predicted": 523450.668515761
+    },
+    {
+      "actual": 483453.0,
+      "predicted": 579785.3780857952
+    },
+    {
+      "actual": 246950.0,
+      "predicted": 328174.49565903615
+    },
+    {
+      "actual": 235000.0,
+      "predicted": 221192.022476962
+    },
+    {
+      "actual": 288790.0,
+      "predicted": 269239.45736063167
+    },
+    {
+      "actual": 229800.0,
+      "predicted": 265361.90788504
+    },
+    {
+      "actual": 516500.0,
+      "predicted": 481212.917436037
+    },
+    {
+      "actual": 1600000.0,
+      "predicted": 1105225.495947681
+    },
+    {
+      "actual": 234000.0,
+      "predicted": 175894.2846584086
+    },
+    {
+      "actual": 230000.0,
+      "predicted": 285082.9984317395
+    },
+    {
+      "actual": 300000.0,
+      "predicted": 271014.2398499366
+    },
+    {
+      "actual": 470000.0,
+      "predicted": 518837.3226607855
+    },
+    {
+      "actual": 339900.0,
+      "predicted": 359058.74980042473
+    },
+    {
+      "actual": 650000.0,
+      "predicted": 446862.5319152665
+    },
+    {
+      "actual": 585000.0,
+      "predicted": 554491.8041605274
+    },
+    {
+      "actual": 699900.0,
+      "predicted": 605779.0524007216
+    },
+    {
+      "actual": 598000.0,
+      "predicted": 663965.4675596273
+    },
+    {
+      "actual": 475000.0,
+      "predicted": 459214.5903717963
+    },
+    {
+      "actual": 314500.0,
+      "predicted": 236905.8565172716
+    },
+    {
+      "actual": 397000.0,
+      "predicted": 454987.47028218803
+    },
+    {
+      "actual": 345000.0,
+      "predicted": 376938.03517355456
+    },
+    {
+      "actual": 325000.0,
+      "predicted": 405618.624468248
+    },
+    {
+      "actual": 265000.0,
+      "predicted": 399834.1949998841
+    },
+    {
+      "actual": 402000.0,
+      "predicted": 514966.579281116
+    },
+    {
+      "actual": 835000.0,
+      "predicted": 695361.598243892
+    },
+    {
+      "actual": 780000.0,
+      "predicted": 881799.5571637545
+    },
+    {
+      "actual": 250000.0,
+      "predicted": 213617.80289173464
+    },
+    {
+      "actual": 1200000.0,
+      "predicted": 862834.4460253313
+    },
+    {
+      "actual": 935000.0,
+      "predicted": 1043802.4359863146
+    },
+    {
+      "actual": 300000.0,
+      "predicted": 261372.3491726594
+    },
+    {
+      "actual": 419000.0,
+      "predicted": 419045.2428650502
+    },
+    {
+      "actual": 410000.0,
+      "predicted": 324363.4713518139
+    },
+    {
+      "actual": 1165000.0,
+      "predicted": 1002885.5394671191
+    },
+    {
+      "actual": 461000.0,
+      "predicted": 937407.9368067189
+    },
+    {
+      "actual": 385000.0,
+      "predicted": 382418.2969207134
+    },
+    {
+      "actual": 669500.0,
+      "predicted": 718046.3297138495
+    },
+    {
+      "actual": 491950.0,
+      "predicted": 652035.389650816
+    },
+    {
+      "actual": 1230000.0,
+      "predicted": 1160689.1208285524
+    },
+    {
+      "actual": 560000.0,
+      "predicted": 474044.4197117254
+    },
+    {
+      "actual": 370000.0,
+      "predicted": 279314.72347184666
+    },
+    {
+      "actual": 263400.0,
+      "predicted": 124664.34650126053
+    },
+    {
+      "actual": 100000.0,
+      "predicted": 109509.1251648778
+    },
+    {
+      "actual": 289950.0,
+      "predicted": 459755.065027148
+    },
+    {
+      "actual": 263000.0,
+      "predicted": 169356.75268149353
+    },
+    {
+      "actual": 397500.0,
+      "predicted": 455691.99540557864
+    },
+    {
+      "actual": 245000.0,
+      "predicted": 150409.10454179608
+    },
+    {
+      "actual": 535000.0,
+      "predicted": 769977.433046004
+    },
+    {
+      "actual": 449000.0,
+      "predicted": 557195.3086563018
+    },
+    {
+      "actual": 490000.0,
+      "predicted": 517439.1052436314
+    },
+    {
+      "actual": 445800.0,
+      "predicted": 393864.442319809
+    },
+    {
+      "actual": 345000.0,
+      "predicted": 340623.3787066535
+    },
+    {
+      "actual": 327500.0,
+      "predicted": 427820.4217050083
+    },
+    {
+      "actual": 436500.0,
+      "predicted": 416142.87249946536
+    },
+    {
+      "actual": 550000.0,
+      "predicted": 512402.8902288741
+    },
+    {
+      "actual": 441000.0,
+      "predicted": 489039.7978627663
+    },
+    {
+      "actual": 406500.0,
+      "predicted": 432585.81968177
+    },
+    {
+      "actual": 243000.0,
+      "predicted": 229406.17563375412
+    },
+    {
+      "actual": 359500.0,
+      "predicted": 323182.0584124597
+    },
+    {
+      "actual": 760000.0,
+      "predicted": 740895.0655967444
+    },
+    {
+      "actual": 1925000.0,
+      "predicted": 1368420.1755116633
+    },
+    {
+      "actual": 408000.0,
+      "predicted": 679915.8310218562
+    },
+    {
+      "actual": 480000.0,
+      "predicted": 513302.899363586
+    },
+    {
+      "actual": 875000.0,
+      "predicted": 598085.9468888203
+    },
+    {
+      "actual": 308000.0,
+      "predicted": 284924.4033247815
+    },
+    {
+      "actual": 880000.0,
+      "predicted": 1075014.5045506349
+    },
+    {
+      "actual": 1730000.0,
+      "predicted": 1547287.9602949447
+    },
+    {
+      "actual": 170000.0,
+      "predicted": 267662.60623086867
+    },
+    {
+      "actual": 491500.0,
+      "predicted": 401431.3274209718
+    },
+    {
+      "actual": 515000.0,
+      "predicted": 578435.0669682298
+    },
+    {
+      "actual": 550000.0,
+      "predicted": 373168.03621523385
+    },
+    {
+      "actual": 255000.0,
+      "predicted": 335903.04263403115
+    },
+    {
+      "actual": 635000.0,
+      "predicted": 763974.4313273521
+    },
+    {
+      "actual": 850000.0,
+      "predicted": 901272.1464893562
+    },
+    {
+      "actual": 265000.0,
+      "predicted": 353329.98433358705
+    },
+    {
+      "actual": 349810.0,
+      "predicted": 233707.20481526235
+    },
+    {
+      "actual": 972000.0,
+      "predicted": 1001254.5178649729
+    },
+    {
+      "actual": 235000.0,
+      "predicted": 99619.60062478896
+    },
+    {
+      "actual": 330000.0,
+      "predicted": 346182.0645709481
+    },
+    {
+      "actual": 500000.0,
+      "predicted": 802082.5974318336
+    },
+    {
+      "actual": 570000.0,
+      "predicted": 580900.487397832
+    },
+    {
+      "actual": 1309500.0,
+      "predicted": 1340665.658918222
+    },
+    {
+      "actual": 544000.0,
+      "predicted": 477954.188880572
+    },
+    {
+      "actual": 439000.0,
+      "predicted": 575536.7380470529
+    },
+    {
+      "actual": 530000.0,
+      "predicted": 453335.0196530214
+    },
+    {
+      "actual": 427500.0,
+      "predicted": 574411.1123424814
+    },
+    {
+      "actual": 337000.0,
+      "predicted": 427744.7500391416
+    },
+    {
+      "actual": 1095000.0,
+      "predicted": 1006818.0075986474
+    },
+    {
+      "actual": 435000.0,
+      "predicted": 482534.7847507274
+    },
+    {
+      "actual": 765000.0,
+      "predicted": 804384.3501701656
+    },
+    {
+      "actual": 492650.0,
+      "predicted": 510096.50452001585
+    },
+    {
+      "actual": 383962.0,
+      "predicted": 556098.4312631324
+    },
+    {
+      "actual": 950000.0,
+      "predicted": 927647.5740021365
+    },
+    {
+      "actual": 457000.0,
+      "predicted": 426249.0453344439
+    },
+    {
+      "actual": 1510000.0,
+      "predicted": 1381737.299122251
+    },
+    {
+      "actual": 882566.0,
+      "predicted": 895562.0337202209
+    },
+    {
+      "actual": 963000.0,
+      "predicted": 1042817.636777114
+    },
+    {
+      "actual": 345000.0,
+      "predicted": 374549.1797868721
+    },
+    {
+      "actual": 2065000.0,
+      "predicted": 1647186.8890838185
+    },
+    {
+      "actual": 800000.0,
+      "predicted": 872976.9472985968
+    },
+    {
+      "actual": 314500.0,
+      "predicted": 333136.808808264
+    },
+    {
+      "actual": 530000.0,
+      "predicted": 856055.7414306072
+    },
+    {
+      "actual": 650000.0,
+      "predicted": 786230.853075979
+    },
+    {
+      "actual": 349500.0,
+      "predicted": 520224.98831769376
+    },
+    {
+      "actual": 1198000.0,
+      "predicted": 1125366.9789530216
+    },
+    {
+      "actual": 165050.0,
+      "predicted": 177544.60364058625
+    },
+    {
+      "actual": 580000.0,
+      "predicted": 708287.7270350184
+    },
+    {
+      "actual": 330000.0,
+      "predicted": 413993.5245554434
+    },
+    {
+      "actual": 875000.0,
+      "predicted": 935132.3548850412
+    },
+    {
+      "actual": 500000.0,
+      "predicted": 554813.9070915338
+    },
+    {
+      "actual": 445000.0,
+      "predicted": 327156.33710513776
+    },
+    {
+      "actual": 274900.0,
+      "predicted": 293821.0926196123
+    },
+    {
+      "actual": 219950.0,
+      "predicted": 323813.89976731356
+    },
+    {
+      "actual": 691500.0,
+      "predicted": 783981.679440284
+    },
+    {
+      "actual": 459500.0,
+      "predicted": 448637.9550724331
+    },
+    {
+      "actual": 955500.0,
+      "predicted": 826646.9332764675
+    },
+    {
+      "actual": 328950.0,
+      "predicted": 406327.36788442906
+    },
+    {
+      "actual": 307000.0,
+      "predicted": 205476.1360426711
+    },
+    {
+      "actual": 382500.0,
+      "predicted": 274641.3090181877
+    },
+    {
+      "actual": 1150000.0,
+      "predicted": 970559.2137156612
+    },
+    {
+      "actual": 1297000.0,
+      "predicted": 774163.9835889749
+    },
+    {
+      "actual": 478000.0,
+      "predicted": 440818.35624295525
+    },
+    {
+      "actual": 260000.0,
+      "predicted": 227920.89603689
+    },
+    {
+      "actual": 850000.0,
+      "predicted": 883014.7434475936
+    },
+    {
+      "actual": 616000.0,
+      "predicted": 808034.9507627485
+    },
+    {
+      "actual": 540000.0,
+      "predicted": 441800.1573517142
+    },
+    {
+      "actual": 300000.0,
+      "predicted": 298253.7538766914
+    },
+    {
+      "actual": 507500.0,
+      "predicted": 519911.4403951672
+    },
+    {
+      "actual": 3800000.0,
+      "predicted": 2305722.069972713
+    },
+    {
+      "actual": 241000.0,
+      "predicted": 281659.5545018886
+    },
+    {
+      "actual": 485000.0,
+      "predicted": 582069.1368701493
+    },
+    {
+      "actual": 695000.0,
+      "predicted": 610756.7964951938
+    },
+    {
+      "actual": 548000.0,
+      "predicted": 579142.8658503117
+    },
+    {
+      "actual": 345000.0,
+      "predicted": 399755.82625378645
+    },
+    {
+      "actual": 280000.0,
+      "predicted": 193499.75301200774
+    },
+    {
+      "actual": 450000.0,
+      "predicted": 334275.2493962168
+    },
+    {
+      "actual": 515000.0,
+      "predicted": 435782.13973729836
+    },
+    {
+      "actual": 1014250.0,
+      "predicted": 990478.8204822531
+    },
+    {
+      "actual": 739900.0,
+      "predicted": 790026.6617464873
+    },
+    {
+      "actual": 600000.0,
+      "predicted": 550471.6797708058
+    },
+    {
+      "actual": 370000.0,
+      "predicted": 408683.41071696253
+    },
+    {
+      "actual": 729032.0,
+      "predicted": 804325.7330865723
+    },
+    {
+      "actual": 510000.0,
+      "predicted": 382782.5855564669
+    },
+    {
+      "actual": 425000.0,
+      "predicted": 419517.2247080971
+    },
+    {
+      "actual": 1080000.0,
+      "predicted": 978393.7027412746
+    },
+    {
+      "actual": 337000.0,
+      "predicted": 342895.9578568321
+    },
+    {
+      "actual": 563000.0,
+      "predicted": 530770.258948882
+    },
+    {
+      "actual": 1695000.0,
+      "predicted": 1146372.2205899735
+    },
+    {
+      "actual": 245000.0,
+      "predicted": 374485.1660963582
+    },
+    {
+      "actual": 590000.0,
+      "predicted": 519088.39511956414
+    },
+    {
+      "actual": 695000.0,
+      "predicted": 775426.03722289
+    },
+    {
+      "actual": 402500.0,
+      "predicted": 470342.91227747337
+    },
+    {
+      "actual": 435000.0,
+      "predicted": 520629.84645183926
+    },
+    {
+      "actual": 660000.0,
+      "predicted": 689783.0569599748
+    },
+    {
+      "actual": 300000.0,
+      "predicted": 285007.0083430516
+    },
+    {
+      "actual": 600000.0,
+      "predicted": 603616.7134087087
+    },
+    {
+      "actual": 205000.0,
+      "predicted": 213854.7637763382
+    },
+    {
+      "actual": 357500.0,
+      "predicted": 406349.96322217165
+    },
+    {
+      "actual": 1110000.0,
+      "predicted": 1061422.0916908705
+    },
+    {
+      "actual": 332888.0,
+      "predicted": 434648.12750792206
+    },
+    {
+      "actual": 174000.0,
+      "predicted": 187375.3569107263
+    },
+    {
+      "actual": 515000.0,
+      "predicted": 529906.103875923
+    },
+    {
+      "actual": 392000.0,
+      "predicted": 598565.2034157861
+    },
+    {
+      "actual": 485000.0,
+      "predicted": 479039.61498144176
+    },
+    {
+      "actual": 217500.0,
+      "predicted": 199144.2560229681
+    },
+    {
+      "actual": 502000.0,
+      "predicted": 380395.8819008252
+    },
+    {
+      "actual": 820000.0,
+      "predicted": 792896.230874816
+    },
+    {
+      "actual": 1640000.0,
+      "predicted": 1243357.441659721
+    },
+    {
+      "actual": 102500.0,
+      "predicted": 248017.9212653327
+    },
+    {
+      "actual": 925000.0,
+      "predicted": 1391379.6292043899
+    },
+    {
+      "actual": 540000.0,
+      "predicted": 550920.718968645
+    },
+    {
+      "actual": 600000.0,
+      "predicted": 621838.072196344
+    },
+    {
+      "actual": 406000.0,
+      "predicted": 362467.0558359426
+    },
+    {
+      "actual": 620000.0,
+      "predicted": 699190.487895396
+    },
+    {
+      "actual": 1060000.0,
+      "predicted": 1250158.8520133118
+    },
+    {
+      "actual": 401000.0,
+      "predicted": 294134.29199080745
+    },
+    {
+      "actual": 725000.0,
+      "predicted": 667404.6965968828
+    },
+    {
+      "actual": 276000.0,
+      "predicted": 391371.65724249685
+    },
+    {
+      "actual": 500000.0,
+      "predicted": 625398.0048233087
+    },
+    {
+      "actual": 375000.0,
+      "predicted": 398855.3374781597
+    },
+    {
+      "actual": 2300000.0,
+      "predicted": 1450401.0152678154
+    },
+    {
+      "actual": 260000.0,
+      "predicted": 349125.1326785985
+    },
+    {
+      "actual": 1565000.0,
+      "predicted": 1319816.3219071412
+    },
+    {
+      "actual": 431000.0,
+      "predicted": 430678.91914041946
+    },
+    {
+      "actual": 321000.0,
+      "predicted": 253990.6567867991
+    },
+    {
+      "actual": 433000.0,
+      "predicted": 346731.1975442497
+    },
+    {
+      "actual": 920000.0,
+      "predicted": 1068910.5666884077
+    },
+    {
+      "actual": 482000.0,
+      "predicted": 391663.00224036345
+    },
+    {
+      "actual": 712000.0,
+      "predicted": 646221.4688708067
+    },
+    {
+      "actual": 505000.0,
+      "predicted": 583449.4768526307
+    },
+    {
+      "actual": 2367000.0,
+      "predicted": 1818044.2531542554
+    },
+    {
+      "actual": 452000.0,
+      "predicted": 392165.1355188701
+    },
+    {
+      "actual": 581000.0,
+      "predicted": 521358.6820136289
+    },
+    {
+      "actual": 952500.0,
+      "predicted": 966347.7362291357
+    },
+    {
+      "actual": 808000.0,
+      "predicted": 721412.1808277301
+    },
+    {
+      "actual": 476000.0,
+      "predicted": 799218.4258919833
+    },
+    {
+      "actual": 535000.0,
+      "predicted": 485806.050854291
+    },
+    {
+      "actual": 1356925.0,
+      "predicted": 1598361.185962766
+    },
+    {
+      "actual": 629800.0,
+      "predicted": 619078.8254634617
+    },
+    {
+      "actual": 417838.0,
+      "predicted": 439553.2708243917
+    },
+    {
+      "actual": 399895.0,
+      "predicted": 432862.4107467561
+    },
+    {
+      "actual": 825000.0,
+      "predicted": 1021858.1502322361
+    },
+    {
+      "actual": 300000.0,
+      "predicted": 328211.90305831935
+    },
+    {
+      "actual": 640000.0,
+      "predicted": 486247.04822464543
+    },
+    {
+      "actual": 460000.0,
+      "predicted": 470992.85959379585
+    },
+    {
+      "actual": 525000.0,
+      "predicted": 578285.7917193
+    },
+    {
+      "actual": 499990.0,
+      "predicted": 593726.7817518258
+    },
+    {
+      "actual": 1020000.0,
+      "predicted": 1114953.4463134566
+    },
+    {
+      "actual": 675000.0,
+      "predicted": 642433.142769191
+    },
+    {
+      "actual": 512031.0,
+      "predicted": 592987.4026373427
+    },
+    {
+      "actual": 310000.0,
+      "predicted": 428118.1839867461
+    },
+    {
+      "actual": 1075000.0,
+      "predicted": 853667.7944341714
+    },
+    {
+      "actual": 255000.0,
+      "predicted": 434089.13239044097
+    },
+    {
+      "actual": 435000.0,
+      "predicted": 413042.4148841329
+    },
+    {
+      "actual": 453000.0,
+      "predicted": 445338.13040634646
+    },
+    {
+      "actual": 260000.0,
+      "predicted": 218280.94487388106
+    },
+    {
+      "actual": 659000.0,
+      "predicted": 848740.5205553907
+    },
+    {
+      "actual": 223000.0,
+      "predicted": 172078.09677616926
+    },
+    {
+      "actual": 851000.0,
+      "predicted": 902011.6548029897
+    },
+    {
+      "actual": 605000.0,
+      "predicted": 593535.7870269417
+    },
+    {
+      "actual": 895000.0,
+      "predicted": 794510.1716566633
+    },
+    {
+      "actual": 519000.0,
+      "predicted": 479003.0523419428
+    },
+    {
+      "actual": 535000.0,
+      "predicted": 490900.40292227716
+    },
+    {
+      "actual": 489000.0,
+      "predicted": 782836.4164960084
+    },
+    {
+      "actual": 250000.0,
+      "predicted": 425138.8795075076
+    },
+    {
+      "actual": 580000.0,
+      "predicted": 612425.8769825274
+    },
+    {
+      "actual": 1038000.0,
+      "predicted": 903419.70435399
+    },
+    {
+      "actual": 605000.0,
+      "predicted": 607709.3639676161
+    },
+    {
+      "actual": 599950.0,
+      "predicted": 620508.344230752
+    },
+    {
+      "actual": 700000.0,
+      "predicted": 633868.2356349127
+    },
+    {
+      "actual": 480000.0,
+      "predicted": 419504.74916499935
+    },
+    {
+      "actual": 329950.0,
+      "predicted": 332704.3139666008
+    },
+    {
+      "actual": 250000.0,
+      "predicted": 155300.75123737875
+    },
+    {
+      "actual": 345000.0,
+      "predicted": 352950.99477790087
+    },
+    {
+      "actual": 175000.0,
+      "predicted": 210789.917044616
+    },
+    {
+      "actual": 185000.0,
+      "predicted": 243643.85241008986
+    },
+    {
+      "actual": 411000.0,
+      "predicted": 407365.2342057419
+    },
+    {
+      "actual": 690000.0,
+      "predicted": 649685.2420316214
+    },
+    {
+      "actual": 265000.0,
+      "predicted": 499614.06977640523
+    },
+    {
+      "actual": 720000.0,
+      "predicted": 750663.2275422312
+    },
+    {
+      "actual": 256000.0,
+      "predicted": 280410.2746552564
+    },
+    {
+      "actual": 255000.0,
+      "predicted": 154152.97519459738
+    },
+    {
+      "actual": 540000.0,
+      "predicted": 467888.6363633458
+    },
+    {
+      "actual": 481015.0,
+      "predicted": 548986.8068842044
+    },
+    {
+      "actual": 575000.0,
+      "predicted": 598474.4085205582
+    },
+    {
+      "actual": 339950.0,
+      "predicted": 375146.8875202243
+    },
+    {
+      "actual": 475000.0,
+      "predicted": 430947.91748529405
+    },
+    {
+      "actual": 732000.0,
+      "predicted": 873980.3802383845
+    },
+    {
+      "actual": 860000.0,
+      "predicted": 807861.1687079726
+    },
+    {
+      "actual": 389000.0,
+      "predicted": 557613.3450787442
+    },
+    {
+      "actual": 645000.0,
+      "predicted": 652360.2855521571
+    },
+    {
+      "actual": 475000.0,
+      "predicted": 502986.66874410736
+    },
+    {
+      "actual": 550000.0,
+      "predicted": 638116.1247123652
+    },
+    {
+      "actual": 305000.0,
+      "predicted": 363258.5633308259
+    },
+    {
+      "actual": 782000.0,
+      "predicted": 829657.426445228
+    },
+    {
+      "actual": 545000.0,
+      "predicted": 376150.2605154801
+    },
+    {
+      "actual": 394500.0,
+      "predicted": 588761.7945246584
+    },
+    {
+      "actual": 600000.0,
+      "predicted": 511361.2056214378
+    },
+    {
+      "actual": 1300000.0,
+      "predicted": 1143567.4005183135
+    },
+    {
+      "actual": 300000.0,
+      "predicted": 270853.43283269665
+    },
+    {
+      "actual": 330000.0,
+      "predicted": 282237.26240115217
+    },
+    {
+      "actual": 723000.0,
+      "predicted": 652702.5492709111
+    },
+    {
+      "actual": 2271150.0,
+      "predicted": 1688835.1955318176
+    },
+    {
+      "actual": 480000.0,
+      "predicted": 366551.44866318686
+    },
+    {
+      "actual": 496000.0,
+      "predicted": 428263.55144921195
+    },
+    {
+      "actual": 625000.0,
+      "predicted": 697970.9598599633
+    },
+    {
+      "actual": 475000.0,
+      "predicted": 468564.91232846153
+    },
+    {
+      "actual": 275250.0,
+      "predicted": 241107.3840384141
+    },
+    {
+      "actual": 253000.0,
+      "predicted": 179928.3386629636
+    },
+    {
+      "actual": 630000.0,
+      "predicted": 663215.8303448214
+    },
+    {
+      "actual": 660500.0,
+      "predicted": 750093.4365162364
+    },
+    {
+      "actual": 262000.0,
+      "predicted": 375613.06276112987
+    },
+    {
+      "actual": 2147500.0,
+      "predicted": 1512322.2774305474
+    },
+    {
+      "actual": 552000.0,
+      "predicted": 601749.1298953784
+    },
+    {
+      "actual": 1411600.0,
+      "predicted": 1012969.8201270626
+    },
+    {
+      "actual": 736000.0,
+      "predicted": 690230.2050811576
+    },
+    {
+      "actual": 355000.0,
+      "predicted": 378157.07414298423
+    },
+    {
+      "actual": 305000.0,
+      "predicted": 207503.30128096644
+    },
+    {
+      "actual": 484998.0,
+      "predicted": 375186.029894696
+    },
+    {
+      "actual": 1054690.0,
+      "predicted": 1167628.4189906542
+    },
+    {
+      "actual": 334500.0,
+      "predicted": 307964.4097497224
+    },
+    {
+      "actual": 475000.0,
+      "predicted": 515910.2770440348
+    },
+    {
+      "actual": 309780.0,
+      "predicted": 337495.02309759246
+    },
+    {
+      "actual": 795000.0,
+      "predicted": 786576.5532806303
+    },
+    {
+      "actual": 274500.0,
+      "predicted": 189071.5167832399
+    },
+    {
+      "actual": 265050.0,
+      "predicted": 181508.02634248877
+    },
+    {
+      "actual": 567500.0,
+      "predicted": 487559.64364501496
+    },
+    {
+      "actual": 915000.0,
+      "predicted": 933544.9638945264
+    },
+    {
+      "actual": 285000.0,
+      "predicted": 273692.51710798097
+    },
+    {
+      "actual": 445838.0,
+      "predicted": 544015.5759031095
+    },
+    {
+      "actual": 304900.0,
+      "predicted": 418638.0774266291
+    },
+    {
+      "actual": 940000.0,
+      "predicted": 922172.1612540272
+    },
+    {
+      "actual": 1127000.0,
+      "predicted": 953325.092246188
+    },
+    {
+      "actual": 835000.0,
+      "predicted": 1086673.0092307837
+    },
+    {
+      "actual": 290000.0,
+      "predicted": 244026.6975694471
+    },
+    {
+      "actual": 250000.0,
+      "predicted": 313935.61305327463
+    },
+    {
+      "actual": 342000.0,
+      "predicted": 358747.8352649699
+    },
+    {
+      "actual": 1012000.0,
+      "predicted": 813876.3476804097
+    },
+    {
+      "actual": 400000.0,
+      "predicted": 424436.81125157437
+    },
+    {
+      "actual": 312500.0,
+      "predicted": 279840.50324691297
+    },
+    {
+      "actual": 267000.0,
+      "predicted": 308558.69215466024
+    },
+    {
+      "actual": 575000.0,
+      "predicted": 549659.4781163867
+    },
+    {
+      "actual": 810000.0,
+      "predicted": 974930.4971741305
+    },
+    {
+      "actual": 850000.0,
+      "predicted": 1032265.4416994832
+    },
+    {
+      "actual": 1015000.0,
+      "predicted": 1208027.841348133
+    },
+    {
+      "actual": 1100000.0,
+      "predicted": 1337852.217701756
+    },
+    {
+      "actual": 240000.0,
+      "predicted": 368457.63440632063
+    },
+    {
+      "actual": 198000.0,
+      "predicted": 253109.08473968
+    },
+    {
+      "actual": 565000.0,
+      "predicted": 585327.754687036
+    },
+    {
+      "actual": 1195000.0,
+      "predicted": 1050983.7960362192
+    },
+    {
+      "actual": 340000.0,
+      "predicted": 315243.939545681
+    },
+    {
+      "actual": 815000.0,
+      "predicted": 918756.9324293265
+    },
+    {
+      "actual": 1875000.0,
+      "predicted": 1538413.1298853857
+    },
+    {
+      "actual": 588000.0,
+      "predicted": 628495.9054365231
+    },
+    {
+      "actual": 280500.0,
+      "predicted": 219330.587242227
+    },
+    {
+      "actual": 390000.0,
+      "predicted": 264549.18287952035
+    },
+    {
+      "actual": 509000.0,
+      "predicted": 539461.7538913668
+    },
+    {
+      "actual": 490600.0,
+      "predicted": 588282.9564880602
+    },
+    {
+      "actual": 650000.0,
+      "predicted": 699518.8524408601
+    },
+    {
+      "actual": 715000.0,
+      "predicted": 871620.9753278707
+    },
+    {
+      "actual": 529950.0,
+      "predicted": 538524.76636366
+    },
+    {
+      "actual": 265000.0,
+      "predicted": 207930.03410591494
+    },
+    {
+      "actual": 1755000.0,
+      "predicted": 953117.1483939427
+    },
+    {
+      "actual": 1140000.0,
+      "predicted": 723821.7885332727
+    },
+    {
+      "actual": 610000.0,
+      "predicted": 1079847.9143715035
+    },
+    {
+      "actual": 554729.0,
+      "predicted": 899253.626151476
+    },
+    {
+      "actual": 395000.0,
+      "predicted": 329484.9143538743
+    },
+    {
+      "actual": 341000.0,
+      "predicted": 486733.64954374474
+    },
+    {
+      "actual": 264500.0,
+      "predicted": 234939.5964359406
+    },
+    {
+      "actual": 395000.0,
+      "predicted": 529572.0297622937
+    },
+    {
+      "actual": 640000.0,
+      "predicted": 692359.4573213282
+    },
+    {
+      "actual": 430000.0,
+      "predicted": 546465.2163335969
+    },
+    {
+      "actual": 410000.0,
+      "predicted": 505333.2257600359
+    },
+    {
+      "actual": 220000.0,
+      "predicted": 230028.9929681922
+    },
+    {
+      "actual": 1625000.0,
+      "predicted": 1004226.4946934844
+    },
+    {
+      "actual": 405500.0,
+      "predicted": 417005.0063817753
+    },
+    {
+      "actual": 633000.0,
+      "predicted": 764432.6917353523
+    },
+    {
+      "actual": 295950.0,
+      "predicted": 263029.59909669537
+    },
+    {
+      "actual": 1042031.0,
+      "predicted": 1304123.081336691
+    },
+    {
+      "actual": 605000.0,
+      "predicted": 674538.8118035141
+    },
+    {
+      "actual": 255000.0,
+      "predicted": 267202.87984982535
+    },
+    {
+      "actual": 474000.0,
+      "predicted": 420897.9313882014
+    },
+    {
+      "actual": 370000.0,
+      "predicted": 418814.0457756447
+    },
+    {
+      "actual": 288000.0,
+      "predicted": 237333.94071740907
+    },
+    {
+      "actual": 100000.0,
+      "predicted": 60416.366434693744
+    },
+    {
+      "actual": 1150000.0,
+      "predicted": 1004106.4112302881
+    },
+    {
+      "actual": 600000.0,
+      "predicted": 779587.647831314
+    },
+    {
+      "actual": 515000.0,
+      "predicted": 556268.8226606402
+    },
+    {
+      "actual": 345000.0,
+      "predicted": 398627.66422125464
+    },
+    {
+      "actual": 975000.0,
+      "predicted": 1349314.0043711248
+    },
+    {
+      "actual": 850000.0,
+      "predicted": 902156.0867701977
+    },
+    {
+      "actual": 439990.0,
+      "predicted": 797416.1732087778
+    },
+    {
+      "actual": 554950.0,
+      "predicted": 598114.478642113
+    },
+    {
+      "actual": 605000.0,
+      "predicted": 532766.4386080944
+    },
+    {
+      "actual": 609000.0,
+      "predicted": 488864.59716011194
+    },
+    {
+      "actual": 425000.0,
+      "predicted": 404678.83932710515
+    },
+    {
+      "actual": 399900.0,
+      "predicted": 353159.9663583192
+    },
+    {
+      "actual": 1025000.0,
+      "predicted": 999115.7856126159
+    },
+    {
+      "actual": 2351956.0,
+      "predicted": 1546359.7492634123
+    },
+    {
+      "actual": 519995.0,
+      "predicted": 504432.7711600522
+    },
+    {
+      "actual": 625000.0,
+      "predicted": 552411.4586737
+    },
+    {
+      "actual": 600000.0,
+      "predicted": 531944.3791699057
+    },
+    {
+      "actual": 1200000.0,
+      "predicted": 800707.6571856819
+    },
+    {
+      "actual": 1738000.0,
+      "predicted": 1020536.873303901
+    },
+    {
+      "actual": 671000.0,
+      "predicted": 806423.4645905911
+    },
+    {
+      "actual": 459500.0,
+      "predicted": 377414.01205027394
+    },
+    {
+      "actual": 499000.0,
+      "predicted": 629973.4948582458
+    },
+    {
+      "actual": 1280000.0,
+      "predicted": 1045467.556887296
+    },
+    {
+      "actual": 395000.0,
+      "predicted": 406136.83391878265
+    },
+    {
+      "actual": 861990.0,
+      "predicted": 883290.9459753989
+    },
+    {
+      "actual": 382500.0,
+      "predicted": 333688.20656270755
+    },
+    {
+      "actual": 404950.0,
+      "predicted": 407106.0641128304
+    },
+    {
+      "actual": 530000.0,
+      "predicted": 623190.9675249212
+    },
+    {
+      "actual": 195000.0,
+      "predicted": 324825.1010398898
+    },
+    {
+      "actual": 747500.0,
+      "predicted": 519460.5504492901
+    },
+    {
+      "actual": 199990.0,
+      "predicted": 66649.44647375273
+    },
+    {
+      "actual": 548800.0,
+      "predicted": 475959.51052789914
+    },
+    {
+      "actual": 870000.0,
+      "predicted": 764950.7769096829
+    },
+    {
+      "actual": 588000.0,
+      "predicted": 660616.9017496321
+    },
+    {
+      "actual": 775000.0,
+      "predicted": 852290.1331412392
+    },
+    {
+      "actual": 670000.0,
+      "predicted": 813267.0893935766
+    },
+    {
+      "actual": 445000.0,
+      "predicted": 457793.24805898604
+    },
+    {
+      "actual": 300000.0,
+      "predicted": 451419.9672943793
+    },
+    {
+      "actual": 480000.0,
+      "predicted": 500872.53543898335
+    },
+    {
+      "actual": 300000.0,
+      "predicted": 246121.84720576194
+    },
+    {
+      "actual": 360000.0,
+      "predicted": 337183.6054402381
+    },
+    {
+      "actual": 527000.0,
+      "predicted": 582554.6103873658
+    },
+    {
+      "actual": 875000.0,
+      "predicted": 1039046.1916676316
+    },
+    {
+      "actual": 266000.0,
+      "predicted": 255226.1622518851
+    },
+    {
+      "actual": 866000.0,
+      "predicted": 1058656.8682518147
+    },
+    {
+      "actual": 335950.0,
+      "predicted": 313951.8606806407
+    },
+    {
+      "actual": 215000.0,
+      "predicted": 69735.97562814597
+    },
+    {
+      "actual": 481000.0,
+      "predicted": 426393.2264317657
+    },
+    {
+      "actual": 320000.0,
+      "predicted": 445166.3718323673
+    },
+    {
+      "actual": 295000.0,
+      "predicted": 401958.60370097536
+    },
+    {
+      "actual": 295000.0,
+      "predicted": 416591.54550082947
+    },
+    {
+      "actual": 320000.0,
+      "predicted": 255923.8342760267
+    },
+    {
+      "actual": 780000.0,
+      "predicted": 933938.020177995
+    },
+    {
+      "actual": 437500.0,
+      "predicted": 579798.5965443873
+    },
+    {
+      "actual": 443000.0,
+      "predicted": 424381.3545833823
+    },
+    {
+      "actual": 575000.0,
+      "predicted": 570780.1278628333
+    },
+    {
+      "actual": 245000.0,
+      "predicted": 421242.4109106718
+    },
+    {
+      "actual": 450000.0,
+      "predicted": 430455.0002910292
+    },
+    {
+      "actual": 536000.0,
+      "predicted": 431008.4799941311
+    },
+    {
+      "actual": 685000.0,
+      "predicted": 620983.427390217
+    },
+    {
+      "actual": 373000.0,
+      "predicted": 307465.2632334111
+    },
+    {
+      "actual": 450000.0,
+      "predicted": 481662.6220388664
+    },
+    {
+      "actual": 645000.0,
+      "predicted": 623891.9244624868
+    },
+    {
+      "actual": 1275000.0,
+      "predicted": 1157551.8833972085
+    },
+    {
+      "actual": 230000.0,
+      "predicted": 261676.47510379675
+    },
+    {
+      "actual": 593000.0,
+      "predicted": 411340.8908636401
+    },
+    {
+      "actual": 558000.0,
+      "predicted": 556353.7415603321
+    },
+    {
+      "actual": 538250.0,
+      "predicted": 587923.049729994
+    },
+    {
+      "actual": 475000.0,
+      "predicted": 546385.5402879384
+    },
+    {
+      "actual": 209950.0,
+      "predicted": 159131.63374475448
+    },
+    {
+      "actual": 410000.0,
+      "predicted": 328186.9987111866
+    },
+    {
+      "actual": 1636000.0,
+      "predicted": 954676.784551433
+    },
+    {
+      "actual": 670000.0,
+      "predicted": 605290.5687704392
+    },
+    {
+      "actual": 821000.0,
+      "predicted": 939915.1931735405
+    },
+    {
+      "actual": 665000.0,
+      "predicted": 708055.7259020351
+    },
+    {
+      "actual": 339000.0,
+      "predicted": 269367.368412588
+    },
+    {
+      "actual": 631500.0,
+      "predicted": 728629.3222718344
+    },
+    {
+      "actual": 570000.0,
+      "predicted": 642083.8053359371
+    },
+    {
+      "actual": 437000.0,
+      "predicted": 564785.5471537475
+    },
+    {
+      "actual": 542500.0,
+      "predicted": 587267.5460626124
+    },
+    {
+      "actual": 229500.0,
+      "predicted": 155871.19774575962
+    },
+    {
+      "actual": 170500.0,
+      "predicted": 161711.68301905622
+    },
+    {
+      "actual": 391500.0,
+      "predicted": 378586.23324095085
+    },
+    {
+      "actual": 296475.0,
+      "predicted": 237263.36200695718
+    },
+    {
+      "actual": 1450000.0,
+      "predicted": 1268934.4439606923
+    },
+    {
+      "actual": 888550.0,
+      "predicted": 890619.0655117868
+    },
+    {
+      "actual": 1360000.0,
+      "predicted": 1438547.7596250612
+    },
+    {
+      "actual": 328000.0,
+      "predicted": 398771.7606077646
+    },
+    {
+      "actual": 300000.0,
+      "predicted": 321798.3500959537
+    },
+    {
+      "actual": 500000.0,
+      "predicted": 453752.372945395
+    },
+    {
+      "actual": 494815.0,
+      "predicted": 509992.4161950418
+    },
+    {
+      "actual": 378000.0,
+      "predicted": 344099.2724104208
+    },
+    {
+      "actual": 505000.0,
+      "predicted": 482076.7429504351
+    },
+    {
+      "actual": 680000.0,
+      "predicted": 597291.6366364465
+    },
+    {
+      "actual": 351999.0,
+      "predicted": 421572.73113060405
+    },
+    {
+      "actual": 510000.0,
+      "predicted": 467358.30136208097
+    },
+    {
+      "actual": 1300000.0,
+      "predicted": 863504.7538695411
+    },
+    {
+      "actual": 374000.0,
+      "predicted": 394542.8416359795
+    },
+    {
+      "actual": 509900.0,
+      "predicted": 617094.6072794131
+    },
+    {
+      "actual": 230000.0,
+      "predicted": 244450.50245763944
+    },
+    {
+      "actual": 527700.0,
+      "predicted": 681883.6694761345
+    },
+    {
+      "actual": 438000.0,
+      "predicted": 411445.86701858795
+    },
+    {
+      "actual": 900000.0,
+      "predicted": 814614.3550375404
+    },
+    {
+      "actual": 1131000.0,
+      "predicted": 772798.8887173957
+    },
+    {
+      "actual": 439000.0,
+      "predicted": 552350.964470776
+    },
+    {
+      "actual": 315000.0,
+      "predicted": 313749.00931786746
+    },
+    {
+      "actual": 765000.0,
+      "predicted": 796472.4405530993
+    },
+    {
+      "actual": 332000.0,
+      "predicted": 368891.5069769262
+    },
+    {
+      "actual": 600000.0,
+      "predicted": 437103.17019752006
+    },
+    {
+      "actual": 378500.0,
+      "predicted": 521049.0284391062
+    },
+    {
+      "actual": 190000.0,
+      "predicted": 59132.73587412166
+    },
+    {
+      "actual": 645000.0,
+      "predicted": 704941.752033677
+    },
+    {
+      "actual": 780000.0,
+      "predicted": 931763.4556689218
+    },
+    {
+      "actual": 370000.0,
+      "predicted": 270844.2955175532
+    },
+    {
+      "actual": 875000.0,
+      "predicted": 908730.0013510925
+    },
+    {
+      "actual": 1049000.0,
+      "predicted": 1214417.620999562
+    },
+    {
+      "actual": 479000.0,
+      "predicted": 479554.52309133613
+    },
+    {
+      "actual": 245000.0,
+      "predicted": 308891.8890934981
+    },
+    {
+      "actual": 542000.0,
+      "predicted": 378916.9879482208
+    },
+    {
+      "actual": 557500.0,
+      "predicted": 506178.68188569846
+    },
+    {
+      "actual": 480000.0,
+      "predicted": 472686.49446775764
+    },
+    {
+      "actual": 330000.0,
+      "predicted": 485774.8748160745
+    },
+    {
+      "actual": 160000.0,
+      "predicted": 193332.36975031556
+    },
+    {
+      "actual": 695500.0,
+      "predicted": 659417.281280996
+    },
+    {
+      "actual": 235500.0,
+      "predicted": 260709.4533644378
+    },
+    {
+      "actual": 326500.0,
+      "predicted": 267591.17547362635
+    },
+    {
+      "actual": 300000.0,
+      "predicted": 376323.4265762673
+    },
+    {
+      "actual": 267000.0,
+      "predicted": 322931.16793133324
+    },
+    {
+      "actual": 292600.0,
+      "predicted": 316103.92393029295
+    },
+    {
+      "actual": 362000.0,
+      "predicted": 383828.7802340977
+    },
+    {
+      "actual": 1087500.0,
+      "predicted": 834178.6878806456
+    },
+    {
+      "actual": 357562.0,
+      "predicted": 338262.8087147265
+    },
+    {
+      "actual": 789900.0,
+      "predicted": 834997.5662634779
+    },
+    {
+      "actual": 513000.0,
+      "predicted": 490912.05122544605
+    },
+    {
+      "actual": 336000.0,
+      "predicted": 590356.665986148
+    },
+    {
+      "actual": 560000.0,
+      "predicted": 598517.407468661
+    },
+    {
+      "actual": 1150000.0,
+      "predicted": 1028524.9047747157
+    },
+    {
+      "actual": 410000.0,
+      "predicted": 419285.7481233076
+    },
+    {
+      "actual": 371500.0,
+      "predicted": 362780.1435041536
+    },
+    {
+      "actual": 368000.0,
+      "predicted": 400428.5774367888
+    },
+    {
+      "actual": 650000.0,
+      "predicted": 706396.0258917455
+    },
+    {
+      "actual": 308950.0,
+      "predicted": 430988.094902479
+    },
+    {
+      "actual": 440000.0,
+      "predicted": 412759.79131427244
+    },
+    {
+      "actual": 630000.0,
+      "predicted": 578964.3614331121
+    },
+    {
+      "actual": 228950.0,
+      "predicted": 121741.06081285392
+    },
+    {
+      "actual": 782000.0,
+      "predicted": 1044437.452255037
+    },
+    {
+      "actual": 245000.0,
+      "predicted": 267764.35041998664
+    },
+    {
+      "actual": 410000.0,
+      "predicted": 449820.65440692636
+    },
+    {
+      "actual": 427550.0,
+      "predicted": 424601.5150805212
+    },
+    {
+      "actual": 235000.0,
+      "predicted": 287616.72409844986
+    },
+    {
+      "actual": 210000.0,
+      "predicted": 284321.7717806069
+    },
+    {
+      "actual": 485000.0,
+      "predicted": 434872.0594744204
+    },
+    {
+      "actual": 410000.0,
+      "predicted": 475331.8507382447
+    },
+    {
+      "actual": 435000.0,
+      "predicted": 495069.56326061266
+    },
+    {
+      "actual": 300000.0,
+      "predicted": 376670.2958341441
+    },
+    {
+      "actual": 455000.0,
+      "predicted": 809648.3261720653
+    },
+    {
+      "actual": 210000.0,
+      "predicted": 279559.4601976633
+    },
+    {
+      "actual": 1050000.0,
+      "predicted": 866447.786069395
+    },
+    {
+      "actual": 458400.0,
+      "predicted": 510976.00824171206
+    },
+    {
+      "actual": 390000.0,
+      "predicted": 309890.7400480269
+    },
+    {
+      "actual": 148226.0,
+      "predicted": 166114.8416506063
+    },
+    {
+      "actual": 711600.0,
+      "predicted": 863472.7831397764
+    },
+    {
+      "actual": 819000.0,
+      "predicted": 732658.877388529
+    },
+    {
+      "actual": 613000.0,
+      "predicted": 715312.7737197278
+    },
+    {
+      "actual": 592350.0,
+      "predicted": 438984.46079953643
+    },
+    {
+      "actual": 232000.0,
+      "predicted": 195486.19542154018
+    },
+    {
+      "actual": 250000.0,
+      "predicted": 297479.63521895296
+    },
+    {
+      "actual": 115000.0,
+      "predicted": 112409.45200747007
+    },
+    {
+      "actual": 1115000.0,
+      "predicted": 896630.263309055
+    },
+    {
+      "actual": 585000.0,
+      "predicted": 519760.8817154849
+    },
+    {
+      "actual": 580000.0,
+      "predicted": 459345.55752232904
+    },
+    {
+      "actual": 165000.0,
+      "predicted": 189639.311780999
+    },
+    {
+      "actual": 430000.0,
+      "predicted": 440645.04354500095
+    },
+    {
+      "actual": 383000.0,
+      "predicted": 482696.2035755557
+    },
+    {
+      "actual": 1195000.0,
+      "predicted": 1287624.329735788
+    },
+    {
+      "actual": 201500.0,
+      "predicted": 464792.0467913199
+    },
+    {
+      "actual": 690000.0,
+      "predicted": 749063.0195743855
+    },
+    {
+      "actual": 325000.0,
+      "predicted": 271555.1220533864
+    },
+    {
+      "actual": 375000.0,
+      "predicted": 347419.64068836725
+    },
+    {
+      "actual": 600000.0,
+      "predicted": 545900.0791304043
+    },
+    {
+      "actual": 340000.0,
+      "predicted": 374703.59262227203
+    },
+    {
+      "actual": 890000.0,
+      "predicted": 724402.8316363401
+    },
+    {
+      "actual": 415000.0,
+      "predicted": 452891.6504152109
+    },
+    {
+      "actual": 255000.0,
+      "predicted": 309156.07179748156
+    },
+    {
+      "actual": 530000.0,
+      "predicted": 971282.5556491393
+    },
+    {
+      "actual": 468000.0,
+      "predicted": 531218.045062387
+    },
+    {
+      "actual": 970000.0,
+      "predicted": 954747.2017285884
+    },
+    {
+      "actual": 599000.0,
+      "predicted": 617136.057607503
+    },
+    {
+      "actual": 399500.0,
+      "predicted": 358826.9642043132
+    },
+    {
+      "actual": 2458000.0,
+      "predicted": 2188988.682897167
+    },
+    {
+      "actual": 1205000.0,
+      "predicted": 1094497.2550938867
+    },
+    {
+      "actual": 325000.0,
+      "predicted": 326629.61099552416
+    },
+    {
+      "actual": 1135250.0,
+      "predicted": 1779163.746294377
+    },
+    {
+      "actual": 568000.0,
+      "predicted": 548653.9723940686
+    },
+    {
+      "actual": 517000.0,
+      "predicted": 595466.2349398567
+    },
+    {
+      "actual": 469950.0,
+      "predicted": 506316.62697454996
+    },
+    {
+      "actual": 1675000.0,
+      "predicted": 1601940.9183893767
+    },
+    {
+      "actual": 2180000.0,
+      "predicted": 1507411.1219347897
+    },
+    {
+      "actual": 623000.0,
+      "predicted": 775276.3179985087
+    },
+    {
+      "actual": 720000.0,
+      "predicted": 694540.0973701382
+    },
+    {
+      "actual": 205000.0,
+      "predicted": 125886.44118416694
+    },
+    {
+      "actual": 148000.0,
+      "predicted": 211084.1330155935
+    },
+    {
+      "actual": 950000.0,
+      "predicted": 908941.4515004728
+    },
+    {
+      "actual": 405000.0,
+      "predicted": 302049.37144828844
+    },
+    {
+      "actual": 293000.0,
+      "predicted": 300729.19185560895
+    },
+    {
+      "actual": 550000.0,
+      "predicted": 532099.048988279
+    },
+    {
+      "actual": 435000.0,
+      "predicted": 371810.08353742585
+    },
+    {
+      "actual": 355000.0,
+      "predicted": 575970.4708387548
+    },
+    {
+      "actual": 673000.0,
+      "predicted": 719987.6908289326
+    },
+    {
+      "actual": 449990.0,
+      "predicted": 524121.7564725294
+    },
+    {
+      "actual": 249000.0,
+      "predicted": 289893.7084620348
+    },
+    {
+      "actual": 380000.0,
+      "predicted": 295559.7552049818
+    },
+    {
+      "actual": 760005.0,
+      "predicted": 734256.6616402582
+    },
+    {
+      "actual": 674600.0,
+      "predicted": 776126.4685429962
+    },
+    {
+      "actual": 812000.0,
+      "predicted": 842263.9749137462
+    },
+    {
+      "actual": 333490.0,
+      "predicted": 311886.08853349654
+    },
+    {
+      "actual": 320000.0,
+      "predicted": 313603.0054711567
+    },
+    {
+      "actual": 999000.0,
+      "predicted": 891273.786565684
+    },
+    {
+      "actual": 810000.0,
+      "predicted": 686840.4907708324
+    },
+    {
+      "actual": 399950.0,
+      "predicted": 483967.39107612404
+    },
+    {
+      "actual": 550000.0,
+      "predicted": 655917.3663892068
+    },
+    {
+      "actual": 290000.0,
+      "predicted": 331785.9469183843
+    },
+    {
+      "actual": 232500.0,
+      "predicted": 250920.72767452354
+    },
+    {
+      "actual": 1355000.0,
+      "predicted": 1007482.9295052172
+    },
+    {
+      "actual": 565000.0,
+      "predicted": 605846.9111380172
+    },
+    {
+      "actual": 749950.0,
+      "predicted": 724379.7726763441
+    },
+    {
+      "actual": 720500.0,
+      "predicted": 873862.9550898641
+    },
+    {
+      "actual": 507000.0,
+      "predicted": 399050.87471407943
+    },
+    {
+      "actual": 989000.0,
+      "predicted": 1041209.7509988536
+    },
+    {
+      "actual": 463000.0,
+      "predicted": 509003.68885199726
+    },
+    {
+      "actual": 310000.0,
+      "predicted": 283416.63175491185
+    },
+    {
+      "actual": 284000.0,
+      "predicted": 412454.7873586401
+    },
+    {
+      "actual": 737500.0,
+      "predicted": 703560.781377591
+    },
+    {
+      "actual": 569000.0,
+      "predicted": 620216.2133391282
+    },
+    {
+      "actual": 700000.0,
+      "predicted": 449989.4172926431
+    },
+    {
+      "actual": 660000.0,
+      "predicted": 503739.84019230644
+    },
+    {
+      "actual": 275000.0,
+      "predicted": 375044.49686176644
+    },
+    {
+      "actual": 570000.0,
+      "predicted": 844461.5547497702
+    },
+    {
+      "actual": 150000.0,
+      "predicted": 74770.96150169265
+    },
+    {
+      "actual": 356000.0,
+      "predicted": 283279.00402167183
+    },
+    {
+      "actual": 610000.0,
+      "predicted": 668317.6371868548
+    },
+    {
+      "actual": 498800.0,
+      "predicted": 386754.01974774164
+    },
+    {
+      "actual": 226550.0,
+      "predicted": 247832.5914371669
+    },
+    {
+      "actual": 692500.0,
+      "predicted": 817010.3403686009
+    },
+    {
+      "actual": 250000.0,
+      "predicted": 107386.12247491791
+    },
+    {
+      "actual": 660000.0,
+      "predicted": 593795.6421583514
+    },
+    {
+      "actual": 295000.0,
+      "predicted": 209205.0292373681
+    },
+    {
+      "actual": 154950.0,
+      "predicted": 203634.48572301905
+    },
+    {
+      "actual": 409124.0,
+      "predicted": 548830.6342881713
+    },
+    {
+      "actual": 287000.0,
+      "predicted": 148762.44404484774
+    },
+    {
+      "actual": 810000.0,
+      "predicted": 748752.5613568712
+    },
+    {
+      "actual": 525000.0,
+      "predicted": 573281.9643298952
+    },
+    {
+      "actual": 525000.0,
+      "predicted": 554435.609238555
+    },
+    {
+      "actual": 275000.0,
+      "predicted": 366676.512474216
+    },
+    {
+      "actual": 583000.0,
+      "predicted": 603711.5842042363
+    },
+    {
+      "actual": 237950.0,
+      "predicted": 299602.030642837
+    },
+    {
+      "actual": 1065000.0,
+      "predicted": 1254280.451658725
+    },
+    {
+      "actual": 679000.0,
+      "predicted": 836263.3187809642
+    },
+    {
+      "actual": 1465000.0,
+      "predicted": 1367439.9455905245
+    },
+    {
+      "actual": 410000.0,
+      "predicted": 477791.4500458337
+    },
+    {
+      "actual": 306000.0,
+      "predicted": 362865.24150606885
+    },
+    {
+      "actual": 215000.0,
+      "predicted": 355499.79326001287
+    },
+    {
+      "actual": 594950.0,
+      "predicted": 631956.7431687731
+    },
+    {
+      "actual": 1250000.0,
+      "predicted": 1220657.0472238576
+    },
+    {
+      "actual": 305000.0,
+      "predicted": 261038.7404364153
+    },
+    {
+      "actual": 425000.0,
+      "predicted": 714914.1596867316
+    },
+    {
+      "actual": 215000.0,
+      "predicted": 245386.68001539883
+    },
+    {
+      "actual": 480000.0,
+      "predicted": 567096.9961980912
+    },
+    {
+      "actual": 550000.0,
+      "predicted": 515406.25819072465
+    },
+    {
+      "actual": 750000.0,
+      "predicted": 751302.9945406463
+    },
+    {
+      "actual": 137124.0,
+      "predicted": 112305.82870249642
+    },
+    {
+      "actual": 840000.0,
+      "predicted": 736545.8103852103
+    },
+    {
+      "actual": 624800.0,
+      "predicted": 824720.9908993377
+    },
+    {
+      "actual": 630000.0,
+      "predicted": 623380.7619269389
+    },
+    {
+      "actual": 590000.0,
+      "predicted": 580212.8400638443
+    },
+    {
+      "actual": 599950.0,
+      "predicted": 571831.3084727678
+    },
+    {
+      "actual": 299880.0,
+      "predicted": 350261.2120672743
+    },
+    {
+      "actual": 400000.0,
+      "predicted": 461267.21113438124
+    },
+    {
+      "actual": 560000.0,
+      "predicted": 459427.5648356052
+    },
+    {
+      "actual": 229000.0,
+      "predicted": 216077.7608969682
+    },
+    {
+      "actual": 525000.0,
+      "predicted": 751686.4273564578
+    },
+    {
+      "actual": 737000.0,
+      "predicted": 589230.2332410322
+    },
+    {
+      "actual": 680000.0,
+      "predicted": 622298.2527594802
+    },
+    {
+      "actual": 635000.0,
+      "predicted": 767690.147365395
+    },
+    {
+      "actual": 740000.0,
+      "predicted": 885811.396096054
+    },
+    {
+      "actual": 335500.0,
+      "predicted": 317556.99774147023
+    },
+    {
+      "actual": 270000.0,
+      "predicted": 272976.8577437381
+    },
+    {
+      "actual": 1037000.0,
+      "predicted": 1128895.446167897
+    },
+    {
+      "actual": 450000.0,
+      "predicted": 474019.4558014063
+    },
+    {
+      "actual": 379000.0,
+      "predicted": 563180.276149253
+    },
+    {
+      "actual": 468000.0,
+      "predicted": 460073.5202150409
+    },
+    {
+      "actual": 321500.0,
+      "predicted": 290288.04123190587
+    },
+    {
+      "actual": 443000.0,
+      "predicted": 441546.16098405106
+    },
+    {
+      "actual": 340000.0,
+      "predicted": 326046.14786653663
+    },
+    {
+      "actual": 470000.0,
+      "predicted": 441792.77102403296
+    },
+    {
+      "actual": 545000.0,
+      "predicted": 568316.2764467143
+    },
+    {
+      "actual": 415000.0,
+      "predicted": 470296.8287067064
+    },
+    {
+      "actual": 599000.0,
+      "predicted": 631350.2906351981
+    },
+    {
+      "actual": 759000.0,
+      "predicted": 591836.4932182927
+    },
+    {
+      "actual": 300000.0,
+      "predicted": 425218.43680969806
+    },
+    {
+      "actual": 1681000.0,
+      "predicted": 1625297.1260389192
+    },
+    {
+      "actual": 359000.0,
+      "predicted": 387464.4264482403
+    },
+    {
+      "actual": 550000.0,
+      "predicted": 458372.8349439888
+    },
+    {
+      "actual": 395000.0,
+      "predicted": 459460.63311906287
+    },
+    {
+      "actual": 486000.0,
+      "predicted": 670259.0980910806
+    },
+    {
+      "actual": 187000.0,
+      "predicted": 125922.23171305022
+    },
+    {
+      "actual": 734950.0,
+      "predicted": 756661.2554054607
+    },
+    {
+      "actual": 284000.0,
+      "predicted": 286693.4150770871
+    },
+    {
+      "actual": 696000.0,
+      "predicted": 727045.3927929089
+    },
+    {
+      "actual": 380000.0,
+      "predicted": 277130.5534688581
+    },
+    {
+      "actual": 625000.0,
+      "predicted": 524399.3028987601
+    },
+    {
+      "actual": 252000.0,
+      "predicted": 124999.33466851647
+    },
+    {
+      "actual": 560000.0,
+      "predicted": 488038.55744741455
+    },
+    {
+      "actual": 395000.0,
+      "predicted": 388013.64153231785
+    },
+    {
+      "actual": 900000.0,
+      "predicted": 688925.3786884653
+    },
+    {
+      "actual": 2680000.0,
+      "predicted": 1669336.040911994
+    },
+    {
+      "actual": 625000.0,
+      "predicted": 561108.1855203708
+    },
+    {
+      "actual": 580000.0,
+      "predicted": 737169.0832363935
+    },
+    {
+      "actual": 309000.0,
+      "predicted": 304718.2663071103
+    },
+    {
+      "actual": 412000.0,
+      "predicted": 564582.9767157974
+    },
+    {
+      "actual": 495000.0,
+      "predicted": 559711.2171698223
+    },
+    {
+      "actual": 215000.0,
+      "predicted": 122462.13879916078
+    },
+    {
+      "actual": 741500.0,
+      "predicted": 569071.0732358216
+    },
+    {
+      "actual": 749000.0,
+      "predicted": 761590.1589253513
+    },
+    {
+      "actual": 659950.0,
+      "predicted": 742992.5450289925
+    },
+    {
+      "actual": 530000.0,
+      "predicted": 400708.49178749253
+    },
+    {
+      "actual": 749000.0,
+      "predicted": 779887.1376510754
+    },
+    {
+      "actual": 2321000.0,
+      "predicted": 1669161.5114689092
+    },
+    {
+      "actual": 595000.0,
+      "predicted": 986011.6412947251
+    },
+    {
+      "actual": 487000.0,
+      "predicted": 592625.7325120935
+    },
+    {
+      "actual": 760000.0,
+      "predicted": 780975.9846243658
+    },
+    {
+      "actual": 1240000.0,
+      "predicted": 1451414.961143123
+    },
+    {
+      "actual": 435000.0,
+      "predicted": 479179.11106118467
+    },
+    {
+      "actual": 374950.0,
+      "predicted": 447788.8429952133
+    },
+    {
+      "actual": 440000.0,
+      "predicted": 372753.6266156421
+    },
+    {
+      "actual": 360000.0,
+      "predicted": 401650.2474085102
+    },
+    {
+      "actual": 879000.0,
+      "predicted": 821875.1919586096
+    },
+    {
+      "actual": 1550000.0,
+      "predicted": 1546478.9730533948
+    },
+    {
+      "actual": 505000.0,
+      "predicted": 344702.75205068075
+    },
+    {
+      "actual": 545000.0,
+      "predicted": 529140.8960005295
+    },
+    {
+      "actual": 600000.0,
+      "predicted": 570859.996673281
+    },
+    {
+      "actual": 775000.0,
+      "predicted": 804815.4285529625
+    },
+    {
+      "actual": 725000.0,
+      "predicted": 619647.6298064636
+    },
+    {
+      "actual": 610000.0,
+      "predicted": 630881.6147731416
+    },
+    {
+      "actual": 350000.0,
+      "predicted": 224439.48210763454
+    },
+    {
+      "actual": 410000.0,
+      "predicted": 275131.3493553372
+    },
+    {
+      "actual": 639000.0,
+      "predicted": 789940.5116437331
+    },
+    {
+      "actual": 439000.0,
+      "predicted": 422490.02647759684
+    },
+    {
+      "actual": 499950.0,
+      "predicted": 404020.23201643303
+    },
+    {
+      "actual": 800000.0,
+      "predicted": 698098.474059941
+    },
+    {
+      "actual": 350000.0,
+      "predicted": 477867.41001292306
+    },
+    {
+      "actual": 279000.0,
+      "predicted": 309806.3827320033
+    },
+    {
+      "actual": 290256.0,
+      "predicted": 214674.36559776939
+    },
+    {
+      "actual": 355000.0,
+      "predicted": 348930.4528599318
+    },
+    {
+      "actual": 263000.0,
+      "predicted": 215092.97587213037
+    },
+    {
+      "actual": 880000.0,
+      "predicted": 552868.8588091305
+    },
+    {
+      "actual": 426500.0,
+      "predicted": 516590.82983735675
+    },
+    {
+      "actual": 735000.0,
+      "predicted": 756507.8970972146
+    },
+    {
+      "actual": 720000.0,
+      "predicted": 807778.6506450477
+    },
+    {
+      "actual": 265000.0,
+      "predicted": 251937.96021049362
+    },
+    {
+      "actual": 840000.0,
+      "predicted": 920779.2070091494
+    },
+    {
+      "actual": 657500.0,
+      "predicted": 696834.4084674049
+    },
+    {
+      "actual": 850000.0,
+      "predicted": 1077120.255352063
+    },
+    {
+      "actual": 425000.0,
+      "predicted": 368925.3042589354
+    },
+    {
+      "actual": 561000.0,
+      "predicted": 681991.0457236893
+    },
+    {
+      "actual": 580000.0,
+      "predicted": 474730.91731177707
+    },
+    {
+      "actual": 248000.0,
+      "predicted": 369740.8533479407
+    },
+    {
+      "actual": 670000.0,
+      "predicted": 725383.2360007295
+    },
+    {
+      "actual": 202000.0,
+      "predicted": 404852.4704515472
+    },
+    {
+      "actual": 26590000.0,
+      "predicted": 188912.888772342
+    },
+    {
+      "actual": 677099.565217,
+      "predicted": 519044.5787095951
+    },
+    {
+      "actual": 405125.0,
+      "predicted": 1060684.798350449
+    },
+    {
+      "actual": 289987.5,
+      "predicted": 256235.19236254404
+    },
+    {
+      "actual": 264270.0,
+      "predicted": 242310.72213929758
+    },
+    {
+      "actual": 602761.0,
+      "predicted": 710818.5523312907
+    },
+    {
+      "actual": 251555.555556,
+      "predicted": 275846.7310478289
+    },
+    {
+      "actual": 214750.0,
+      "predicted": 159706.7769191516
+    },
+    {
+      "actual": 258125.0,
+      "predicted": 295478.15362011705
+    },
+    {
+      "actual": 677099.565217,
+      "predicted": 644976.2826379961
+    },
+    {
+      "actual": 167500.0,
+      "predicted": 353060.3267611227
+    },
+    {
+      "actual": 471500.0,
+      "predicted": 742969.9412074428
+    },
+    {
+      "actual": 464600.0,
+      "predicted": 687840.0769363181
+    },
+    {
+      "actual": 132250.0,
+      "predicted": 257516.90977483417
+    },
+    {
+      "actual": 433111.111111,
+      "predicted": 443402.15734417853
+    },
+    {
+      "actual": 542500.0,
+      "predicted": 996210.9520831606
+    },
+    {
+      "actual": 368112.5,
+      "predicted": 562940.9883670675
+    },
+    {
+      "actual": 673476.818182,
+      "predicted": 430633.16780817776
+    },
+    {
+      "actual": 558653.846154,
+      "predicted": 576769.6178972492
+    },
+    {
+      "actual": 168333.333333,
+      "predicted": 140816.1283550465
+    },
+    {
+      "actual": 268971.875,
+      "predicted": 285866.26910637383
+    },
+    {
+      "actual": 318000.0,
+      "predicted": 735932.2461337848
+    },
+    {
+      "actual": 550607.142857,
+      "predicted": 571534.8021960781
+    },
+    {
+      "actual": 1288333.33333,
+      "predicted": 1168527.5622954764
+    },
+    {
+      "actual": 584000.0,
+      "predicted": 689088.5360721189
+    },
+    {
+      "actual": 245000.0,
+      "predicted": 775040.6607969333
+    },
+    {
+      "actual": 287919.782609,
+      "predicted": 330248.3154356871
+    },
+    {
+      "actual": 672500.0,
+      "predicted": 796169.3180987467
+    },
+    {
+      "actual": 454790.0,
+      "predicted": 654983.2452095422
+    },
+    {
+      "actual": 282508.888889,
+      "predicted": 316829.1742324587
+    },
+    {
+      "actual": 473200.0,
+      "predicted": 606995.951575583
+    },
+    {
+      "actual": 406062.5,
+      "predicted": 534643.1634089675
+    },
+    {
+      "actual": 282766.666667,
+      "predicted": 448078.18618707557
+    },
+    {
+      "actual": 486445.833333,
+      "predicted": 604260.8807211687
+    },
+    {
+      "actual": 486895.0,
+      "predicted": 604645.0078284051
+    },
+    {
+      "actual": 430277.777778,
+      "predicted": 390933.8737823796
+    },
+    {
+      "actual": 229629.5,
+      "predicted": 214348.12210409448
+    },
+    {
+      "actual": 182805.0,
+      "predicted": 49694.15103199665
+    },
+    {
+      "actual": 380680.555556,
+      "predicted": 473723.8810195836
+    },
+    {
+      "actual": 396166.666667,
+      "predicted": 459121.74623969436
+    },
+    {
+      "actual": 252980.0,
+      "predicted": 405567.25110612536
+    },
+    {
+      "actual": 289373.307692,
+      "predicted": 391897.4329091099
+    },
+    {
+      "actual": 210614.285714,
+      "predicted": 217768.8131799138
+    },
+    {
+      "actual": 308166.666667,
+      "predicted": 473594.8060912431
+    },
+    {
+      "actual": 534333.333333,
+      "predicted": 491356.1280157437
+    },
+    {
+      "actual": 416904.166667,
+      "predicted": 612439.8048478032
+    },
+    {
+      "actual": 203400.0,
+      "predicted": 311359.02894601226
+    },
+    {
+      "actual": 220600.0,
+      "predicted": 277268.41159611335
+    }
+  ]
+}
